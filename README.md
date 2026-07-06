@@ -1,36 +1,92 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
+  <img src="public/images/LOGO.png" alt="KeyLine Rentals" width="400" />
+  <br /><br />
+  <h3>Simple, fair, personal — that's KeyLine.</h3>
+  <p>Hassle-free car rental in Dubai. Browse cars, send a WhatsApp, and drive away.</p>
+</div>
+
+---
+
+## Screenshots
+
+| English | العربية |
+|--------|---------|
+| ![Home Page](public/SCREEN_SHOT/HOME%20PAGE.png) | ![الصفحة الرئيسية](public/SCREEN_SHOT/HOME%20PAGE%20AR.png) |
+
+## Features
+
+- **Multilingual** — English, French, Arabic with full RTL support
+- **WhatsApp Integration** — Book any car with a single WhatsApp message
+- **Google Sheets CMS** — Manage fleet, reviews, and FAQs via Google Sheets
+- **Compare Cars** — Side-by-side comparison of up to 3 vehicles
+- **Responsive** — Mobile-first design, looks great on all screens
+- **SEO Optimized** — Metadata, sitemap, and robots configuration
+
+## Tech Stack
+
+| Technology | Purpose |
+|-----------|---------|
+| [Next.js 16](https://nextjs.org) | React framework (App Router) |
+| [React 19](https://react.dev) | UI library |
+| [TypeScript](https://typescriptlang.org) | Type safety |
+| [Tailwind CSS 4](https://tailwindcss.com) | Utility-first styling |
+| [Framer Motion](https://framermotion.framer.website) | Animations |
+| [next-intl](https://next-intl.dev) | Internationalization |
+| [Lucide](https://lucide.dev) | Icons |
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Project Structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+├── app/
+│   ├── [locale]/          # Routes (home, cars, about, reviews, contact)
+│   ├── layout.tsx         # Root layout (fonts)
+│   ├── globals.css        # Global styles & theme tokens
+│   ├── robots.ts          # SEO robots
+│   └── sitemap.ts         # XML sitemap
+├── components/
+│   ├── sections/          # Page sections (Hero, Fleet, Reviews, etc.)
+│   ├── Header.tsx         # Navigation header
+│   └── decorations.tsx    # Geometric patterns
+├── lib/
+│   ├── sheets.ts          # Google Sheets API client
+│   ├── utils.ts           # Tailwind merge utility
+│   └── whatsapp.ts        # WhatsApp deep link builder
+├── messages/              # Translation files (en, fr, ar)
+└── types/                 # TypeScript types
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deployment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Deploy on [Vercel](https://vercel.com):
 
-## Deploy on Vercel
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Set environment variables in Vercel dashboard:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+| Variable | Description |
+|----------|-------------|
+| `GOOGLE_SHEETS_ID` | Google Sheets document ID |
+| `GOOGLE_API_KEY` | Google API key with Sheets scope |
+| `NEXT_PUBLIC_WHATSAPP_NUMBER` | WhatsApp business number |
+| `NEXT_PUBLIC_SITE_URL` | Production URL |
+
+---
+
+<p align="center">Built with Next.js · © KeyLine Rentals</p>
