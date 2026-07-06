@@ -1,0 +1,141 @@
+{
+  "nav": {
+    "home": "Home",
+    "cars": "Cars",
+    "about": "About",
+    "reviews": "Reviews",
+    "contact": "Contact",
+    "menuLabel": "Menu",
+    "languageLabel": "Language"
+  },
+  "hero": {
+    "title": "Need a car? I've got you covered.",
+    "subtitle": "Hassle-free car rental in Dubai. Pick your car, send a message, and drive away.",
+    "cta": "Browse Cars",
+    "learnMore": "Learn More",
+    "available": "Available",
+    "altImage": "Keyline Rentals fleet"
+  },
+  "howItWorks": {
+    "label": "How It Works",
+    "title": "Three Simple Steps",
+    "subtitle": "Getting a car is easier than you think.",
+    "step1Title": "Send a Message",
+    "step1Desc": "Pick a car and send me a WhatsApp. Tell me when and where you need it.",
+    "step2Title": "Choose Your Car",
+    "step2Desc": "Browse our fleet, compare prices, and pick the one that suits you best.",
+    "step3Title": "Drive Away",
+    "step3Desc": "Pick up the car, enjoy the ride, and return it when you're done."
+  },
+  "stats": {
+    "cars": "Cars Available",
+    "customers": "Happy Customers",
+    "rating": "Average Rating",
+    "years": "Years Serving Dubai"
+  },
+  "fleet": {
+    "label": "Our Fleet",
+    "title": "Available Cars",
+    "subtitle": "Every car is checked by me before it goes out. No surprises, just honest pricing.",
+    "from": "from",
+    "perDay": "/day",
+    "whatsapp": "Ask on WhatsApp",
+    "message": "Hi, I'm interested in the {car} ({price}/day). Is it available?",
+    "viewAll": "View all cars",
+    "fuelPetrol": "Petrol",
+    "fuelDiesel": "Diesel",
+    "transmissionAuto": "Auto"
+  },
+  "cta": {
+    "title": "Ready to hit the road?",
+    "subtitle": "Send me a WhatsApp and I'll have a car ready for you.",
+    "button": "Message on WhatsApp",
+    "message": "Hi! I'd like to rent a car."
+  },
+  "whyChooseUs": {
+    "label": "Why Keyline",
+    "title": "Why Choose Us",
+    "subtitle": "What makes us different from other rental companies.",
+    "r1Title": "Inspected & Clean",
+    "r1Desc": "Every car is personally inspected and cleaned before you receive it.",
+    "r2Title": "Fast Response",
+    "r2Desc": "Message me on WhatsApp and I'll reply within minutes, not hours.",
+    "r3Title": "Top Rated",
+    "r3Desc": "4.9 average rating from real customers who rented with us.",
+    "r4Title": "No Hidden Fees",
+    "r4Desc": "The price you see is the price you pay. No surprises, ever.",
+    "r5Title": "Direct Communication",
+    "r5Desc": "You talk directly to the owner. No call centers, no runaround.",
+    "r6Title": "Best Value",
+    "r6Desc": "Competitive rates with no compromise on quality."
+  },
+  "about": {
+    "badgeTitle": "Behind Keyline",
+    "v1Title": "Trusted",
+    "v1Desc": "Every car inspected before delivery",
+    "v2Title": "Personal",
+    "v2Desc": "You talk directly to the owner",
+    "v3Title": "Fair",
+    "v3Desc": "Transparent pricing, no hidden fees"
+  },
+  "reviews": {
+    "title": "Testimonials",
+    "heading": "What Guests Say",
+    "subtitle": "Real feedback from people who drove with us.",
+    "readAll": "Read all reviews",
+    "1name": "Mona S.",
+    "1text": "Best car rental experience in Dubai. No waiting, no paperwork drama. The car was spotless.",
+    "2name": "Rashed A.",
+    "2text": "Booked a car for a week. Price was exactly what was quoted — no surprises. Will definitely use again.",
+    "3name": "Clara D.",
+    "3text": "Ahmed made the whole process so easy. Sent a WhatsApp and had the car within the hour."
+  },
+  "faq": {
+    "label": "FAQ",
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know before renting.",
+    "q1": "What do I need to rent a car?",
+    "a1": "A valid driver's license, your passport or Emirates ID, and a security deposit. For tourists, an international driving permit is recommended.",
+    "q2": "Is insurance included?",
+    "a2": "Yes, basic insurance is included with every rental. Comprehensive coverage is available at an additional cost.",
+    "q3": "Can I deliver the car to a different location?",
+    "a3": "Absolutely. We offer delivery and pickup anywhere in Dubai. Additional charges may apply for distant locations.",
+    "q4": "What is your cancellation policy?",
+    "a4": "Free cancellation up to 24 hours before your booking starts. Late cancellations may incur a small fee.",
+    "q5": "How do I contact you after hours?",
+    "a5": "You can always reach me on WhatsApp. I check messages throughout the day and will get back to you as soon as possible."
+  },
+  "contact": {
+    "title": "Contact",
+    "heading": "Let's Talk",
+    "subtitle": "Message me directly — I usually reply within minutes.",
+    "address": "Address",
+    "hours": "Hours",
+    "phone": "Phone",
+    "email": "Email",
+    "whatsapp": "Send a Message",
+    "whatsappMessage": "Hi! I'd like to know more about your cars."
+  },
+  "footer": {
+    "tagline": "Simple, fair, personal — that's Keyline.",
+    "rights": "All rights reserved.",
+    "navCars": "Cars",
+    "navAbout": "About",
+    "navReviews": "Reviews",
+    "navContact": "Contact"
+  },
+  "pages": {
+    "carsTitle": "Our Fleet",
+    "carsDesc": "Browse our selection of well-maintained cars. Each one is checked before it goes out.",
+    "aboutTitle": "About Keyline",
+    "aboutDesc": "The story behind the business — personal, transparent, and built on trust.",
+    "reviewsTitle": "Guest Reviews",
+    "reviewsDesc": "Real feedback from people who rented with us.",
+    "contactTitle": "Get in Touch",
+    "contactDesc": "Message me directly and I'll get back to you as soon as possible."
+  },
+  "seo": {
+    "title": "Keyline Rentals — Simple Car Rental in Dubai",
+    "description": "Hassle-free car rental in Dubai. Browse cars, send a WhatsApp, and drive away. No hidden fees, no complicated booking."
+  }
+}

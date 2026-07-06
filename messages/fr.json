@@ -1,0 +1,141 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "cars": "Voitures",
+    "about": "À propos",
+    "reviews": "Avis",
+    "contact": "Contact",
+    "menuLabel": "Menu",
+    "languageLabel": "Langue"
+  },
+  "hero": {
+    "title": "Vous avez besoin d'une voiture ? Je m'occupe de tout.",
+    "subtitle": "Location de voitures sans tracas à Dubai. Choisissez votre voiture, envoyez un message, et prenez la route.",
+    "cta": "Voir les Voitures",
+    "learnMore": "En Savoir Plus",
+    "available": "Disponible",
+    "altImage": "Flotte Keyline Rentals"
+  },
+  "howItWorks": {
+    "label": "Comment ça Marche",
+    "title": "Trois Étapes Simples",
+    "subtitle": "Louer une voiture est plus simple que vous ne le pensez.",
+    "step1Title": "Envoyez un Message",
+    "step1Desc": "Choisissez une voiture et envoyez-moi un WhatsApp. Dites-moi quand et où vous en avez besoin.",
+    "step2Title": "Choisissez Votre Voiture",
+    "step2Desc": "Parcourez notre flotte, comparez les prix et choisissez celle qui vous convient.",
+    "step3Title": "Prenez la Route",
+    "step3Desc": "Récupérez la voiture, profitez du trajet et rendez-la quand vous avez fini."
+  },
+  "stats": {
+    "cars": "Voitures Disponibles",
+    "customers": "Clients Satisfaits",
+    "rating": "Note Moyenne",
+    "years": "Ans à Dubai"
+  },
+  "fleet": {
+    "label": "Notre Flotte",
+    "title": "Voitures Disponibles",
+    "subtitle": "Chaque voiture est vérifiée par moi avant de sortir. Sans surprises, juste des prix honnêtes.",
+    "from": "à partir de",
+    "perDay": "/jour",
+    "whatsapp": "Demander sur WhatsApp",
+    "message": "Bonjour, je suis intéressé par la {car} ({price}/jour). Est-elle disponible ?",
+    "viewAll": "Voir toutes les voitures",
+    "fuelPetrol": "Essence",
+    "fuelDiesel": "Diesel",
+    "transmissionAuto": "Automatique"
+  },
+  "cta": {
+    "title": "Prêt à prendre la route ?",
+    "subtitle": "Envoyez-moi un WhatsApp et je préparerai votre voiture.",
+    "button": "Message sur WhatsApp",
+    "message": "Bonjour ! J'aimerais louer une voiture."
+  },
+  "whyChooseUs": {
+    "label": "Pourquoi Keyline",
+    "title": "Pourquoi Nous Choisir",
+    "subtitle": "Ce qui nous rend différents des autres agences de location.",
+    "r1Title": "Inspecté & Propre",
+    "r1Desc": "Chaque voiture est inspectée et nettoyée avant d'être remise.",
+    "r2Title": "Réponse Rapide",
+    "r2Desc": "Envoyez-moi un WhatsApp et je réponds en quelques minutes.",
+    "r3Title": "Bien Noté",
+    "r3Desc": "Note moyenne de 4.9 par des vrais clients.",
+    "r4Title": "Pas de Frais Cachés",
+    "r4Desc": "Le prix affiché est le prix payé. Sans surprises.",
+    "r5Title": "Contact Direct",
+    "r5Desc": "Vous parlez directement au propriétaire. Pas de standard téléphonique.",
+    "r6Title": "Meilleur Rapport Qualité-Prix",
+    "r6Desc": "Tarifs compétitifs sans compromis sur la qualité."
+  },
+  "about": {
+    "badgeTitle": "Derrière Keyline",
+    "v1Title": "Digne de confiance",
+    "v1Desc": "Chaque voiture inspectée avant la remise",
+    "v2Title": "Personnel",
+    "v2Desc": "Vous parlez directement au propriétaire",
+    "v3Title": "Juste",
+    "v3Desc": "Prix transparents, sans frais cachés"
+  },
+  "reviews": {
+    "title": "Témoignages",
+    "heading": "Avis Clients",
+    "subtitle": "Les retours de nos clients qui ont conduit avec nous.",
+    "readAll": "Lire tous les avis",
+    "1name": "Mona S.",
+    "1text": "La meilleure expérience de location à Dubai. Pas d'attente, pas de paperasse. La voiture était impeccable.",
+    "2name": "Rachid A.",
+    "2text": "Loué une voiture pour une semaine. Le prix était exactement celui annoncé — aucune surprise. Je reviendrai.",
+    "3name": "Clara D.",
+    "3text": "Ahmed a rendu tout le processus tellement simple. Un WhatsApp et j'avais la voiture en moins d'une heure."
+  },
+  "faq": {
+    "label": "FAQ",
+    "title": "Questions Fréquentes",
+    "subtitle": "Tout ce que vous devez savoir avant de louer.",
+    "q1": "De quoi ai-je besoin pour louer une voiture ?",
+    "a1": "Un permis de conduire valide, votre passeport ou carte d'identité, et une caution. Un permis international est recommandé pour les touristes.",
+    "q2": "L'assurance est-elle incluse ?",
+    "a2": "Oui, une assurance de base est incluse. Une couverture complète est disponible moyennant un supplément.",
+    "q3": "Puis-je récupérer la voiture à un autre endroit ?",
+    "a3": "Absolument. Nous livrons et récupérons partout à Dubai. Des frais supplémentaires peuvent s'appliquer.",
+    "q4": "Quelle est votre politique d'annulation ?",
+    "a4": "Annulation gratuite jusqu'à 24h avant la réservation. Des frais peuvent s'appliquer pour les annulations tardives.",
+    "q5": "Comment vous contacter en dehors des heures d'ouverture ?",
+    "a5": "Vous pouvez toujours me joindre sur WhatsApp. Je réponds dès que possible."
+  },
+  "contact": {
+    "title": "Contact",
+    "heading": "Parlons-en",
+    "subtitle": "Envoyez-moi un message — je réponds généralement en quelques minutes.",
+    "address": "Adresse",
+    "hours": "Horaires",
+    "phone": "Téléphone",
+    "email": "Email",
+    "whatsapp": "Envoyer un Message",
+    "whatsappMessage": "Bonjour ! J'aimerais en savoir plus sur vos voitures."
+  },
+  "footer": {
+    "tagline": "Simple, équitable, personnel — c'est Keyline.",
+    "rights": "Tous droits réservés.",
+    "navCars": "Voitures",
+    "navAbout": "À propos",
+    "navReviews": "Avis",
+    "navContact": "Contact"
+  },
+  "pages": {
+    "carsTitle": "Notre Flotte",
+    "carsDesc": "Parcourez notre sélection de voitures bien entretenues. Chacune est vérifiée avant de sortir.",
+    "aboutTitle": "À propos de Keyline",
+    "aboutDesc": "L'histoire derrière l'entreprise — personnelle, transparente et fondée sur la confiance.",
+    "reviewsTitle": "Avis Clients",
+    "reviewsDesc": "Les retours de personnes qui ont loué chez nous.",
+    "contactTitle": "Contactez-nous",
+    "contactDesc": "Envoyez-moi un message directement et je vous répondrai dès que possible."
+  },
+  "seo": {
+    "title": "Keyline Rentals — Location de Voitures Simple à Dubai",
+    "description": "Location de voitures sans tracas à Dubai. Parcourez les voitures, envoyez un WhatsApp, et prenez la route. Sans frais cachés."
+  }
+}
