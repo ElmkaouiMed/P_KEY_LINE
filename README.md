@@ -5,6 +5,8 @@
   <p>Hassle-free car rental in Dubai. Browse cars, send a WhatsApp, and drive away.</p>
 </div>
 
+> **[Live Demo](https://keyline-rental.vercel.app)** — Try it live
+
 ---
 
 ## Screenshots
@@ -40,8 +42,6 @@
 npm install
 npm run dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000).
 
 ### Build
 
@@ -89,4 +89,7 @@ Set environment variables in Vercel dashboard:
 
 ---
 
-<p align="center">Built with Next.js · © KeyLine Rentals</p>
+<p align="center">
+  <a href="https://keyline-rental.vercel.app">Live Demo</a> ·
+  Built with Next.js · © KeyLine Rentals
+</p>
